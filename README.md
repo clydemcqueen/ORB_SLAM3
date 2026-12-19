@@ -8,8 +8,9 @@
 * The build process is simpler
 * Some warnings were removed, others were suppressed (for now)
 * Adds github CI
+* There are several fixes to mono_imu
 
-See [build.sh](build.sh) or the [Dockerfile](Dockerfile) for build instructions.
+See [evaluation/README.md](evaluation/README.md) or the [Dockerfile](Dockerfile) for build and test instructions.
 
 Much of the information below is outdated.
 
